@@ -8,6 +8,4 @@ function somaMultiplos() {
   return soma;
 }
 
-console.log("Soma dos múltiplos de 5 ou 7 abaixo de 1000 =", somaMultiplos());
-
 module.exports = somaMultiplos;

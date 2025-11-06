@@ -1,11 +1,15 @@
 {
   "name": "desafios-ebac",
   "version": "1.0.0",
-  "description": "Soluções para desafios de lógica EBAC",
+  "description": "Soluções para desafios de lógica EBAC com testes Jest",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "test": "jest"
   },
-  "author": "Seu Nome",
-  "license": "MIT"
+  "author": "Alison Luan Gomes",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
 }

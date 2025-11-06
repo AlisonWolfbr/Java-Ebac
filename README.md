@@ -1,26 +1,13 @@
-# 🧩 Desafios EBAC
+# 🧩 Desafios EBAC - Módulo 2
 
-Soluções em JavaScript para três desafios de lógica de programação.
+Projeto Node.js com soluções para três desafios e testes unitários em Jest.
 
-## 🚀 Desafios
-
-### 1️⃣ Calcular o MDC entre dois números
-- Função: `calcularMDC(a, b)`
-
-### 2️⃣ Encontrar os índices do maior e menor valor em um array
-- Função: `indicesMaiorMenor(array)`
-
-### 3️⃣ Somar todos os múltiplos de 5 ou 7 abaixo de 1000
-- Função: `somaMultiplos()`
-
-## ▶️ Como executar
-
-```bash
-git clone https://github.com/seu-usuario/desafios-ebac.git
-cd desafios-ebac
-npm install
-npm start
-```
-
-## 📄 Licença
-MIT
+## Como executar
+1. Instale dependências:
+   ```bash
+   npm install
+   ```
+2. Rode os testes:
+   ```bash
+   npm test
+   ```

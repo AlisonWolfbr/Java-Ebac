@@ -1,4 +1,7 @@
 function indicesMaiorMenor(array) {
+  if (!Array.isArray(array) || array.length === 0) {
+    throw new Error('array deve ser um array não vazio');
+  }
   let indiceMaior = 0;
   let indiceMenor = 0;
 
@@ -9,9 +12,5 @@ function indicesMaiorMenor(array) {
 
   return { indiceMaior, indiceMenor };
 }
-
-const exemplo = [10, 5, 30, 2, 25];
-console.log("Array:", exemplo);
-console.log("Índices:", indicesMaiorMenor(exemplo));
 
 module.exports = indicesMaiorMenor;

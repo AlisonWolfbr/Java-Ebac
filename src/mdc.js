@@ -1,4 +1,6 @@
 function calcularMDC(a, b) {
+  a = Math.abs(a);
+  b = Math.abs(b);
   while (b !== 0) {
     let temp = b;
     b = a % b;
@@ -6,7 +8,5 @@ function calcularMDC(a, b) {
   }
   return a;
 }
-
-console.log("MDC(24, 36) =", calcularMDC(24, 36));
 
 module.exports = calcularMDC;
