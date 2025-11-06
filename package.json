@@ -1,0 +1,11 @@
+{
+  "name": "desafios-ebac",
+  "version": "1.0.0",
+  "description": "Soluções para desafios de lógica EBAC",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Seu Nome",
+  "license": "MIT"
+}
